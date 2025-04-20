@@ -1,0 +1,1 @@
+//Pagina que explica todas as funcionalidades do checkout
